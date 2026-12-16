@@ -328,7 +328,7 @@ body.pdfmode .blk.blink2{animation:none}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rblink{border-color:#fff!important;animation-name:pulsew!important}}
 @keyframes pulsew{0%{transform:scale(1);box-shadow:0 0 0 0 rgba(255,255,255,.55)}50%{transform:scale(1.07)}100%{transform:scale(1);box-shadow:0 0 0 9px rgba(255,255,255,0)}}
 @media (prefers-reduced-motion:reduce){.rblink{animation:none!important}}
-</style><style id="bfx2">html body .blk.wrap{font-weight:800!important;text-shadow:.35px 0 0 currentColor,-.35px 0 0 currentColor;-webkit-text-stroke:.45px currentColor!important;paint-order:stroke fill}html body .grid.nar .blk.wrap small,html body .blk.wrap small{-webkit-text-stroke:0!important;text-shadow:none!important;font-weight:800!important;font-size:max(13px,.95em)!important;margin-top:3px;display:block;opacity:1!important;color:#3a2f1f!important}</style>
+</style><style id="bfx2">html body .blk.wrap{font-weight:800!important;text-shadow:.35px 0 0 currentColor,-.35px 0 0 currentColor;-webkit-text-stroke:.45px currentColor!important;paint-order:stroke fill}html body .grid.nar .blk.wrap small,html body .blk.wrap small{-webkit-text-stroke:0!important;text-shadow:none!important;font-weight:800!important;font-size:max(13px,.95em)!important;margin-top:3px;display:block;opacity:1!important;color:#3a2f1f!important}</style><style id="ioscrash">header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:var(--bg)!important}html body .blk.wrap,.blk.wrap{-webkit-text-stroke:0!important;paint-order:normal!important}</style>
 <div class="wrap">
 <button id="pdfbtn" type="button" hidden>⬇ تنزيل PDF</button>
 <svg width="0" height="0" style="position:absolute"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter></svg>
@@ -776,4 +776,7 @@ document.getElementById('pdfbtn').addEventListener('click',makePDF);
 window.addEventListener('hashchange',pdfBtnSync);document.addEventListener('click',()=>setTimeout(pdfBtnSync,0));
 route();pdfBtnSync();
 </script>
+
+
+
 </body></html>
